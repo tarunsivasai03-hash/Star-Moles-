@@ -11,16 +11,6 @@ https://tarunsivasai03-hash.github.io/Star-Moles-/
 
 ---
 
-## 📸 Preview
-
-> Add a screenshot or GIF here
-
-```md
-![Star Moles Screenshot](preview.png)
-```
-
----
-
 ## ✨ Features
 
 - 🎯 Fast-paced reaction gameplay
